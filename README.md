@@ -102,7 +102,7 @@ hdc shell aa test -b com.example.campuscardlab -m entry_test -s unittest OpenHar
 ## 截图与录屏
 
 - 截图：`docs/final/screenshots/01–20`（标题页、案件概要、场景页、线索归档、B1 铁门三条路线、线索板、推论成立、选项解锁、杀进程前、重启后继续调查、重启后现场恢复、线索入袋提示、推论结论卡、结局封存、A 结局复盘、复盘线索清单、B 结局复盘、推理失败反馈、切回实验入口验证）
-- 录屏：待补（主线通关 / 杀进程恢复 / 分支与异常），分镜脚本见《演示与测试清单》第四节
+- 录屏：[演示录屏.mp4](docs/final/recordings/演示录屏.mp4)（OBS 录制，约 70 秒；打开链接后在页面右上角「Download raw file」/ 下载按钮保存原视频），分镜脚本见《演示与测试清单》第四节
 
 ## 进度
 
